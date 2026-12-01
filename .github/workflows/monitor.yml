@@ -2,8 +2,8 @@ name: Pipeline Online Services Monitor
 
 on:
   schedule:
-    # Run every 6 hours (00:00, 06:00, 12:00, 18:00 UTC)
-    - cron: '0 */6 * * *'
+    # Run every 4 hours at :37 past the hour (00:37, 04:37, 08:37, 12:37, 16:37, 20:37 UTC)
+    - cron: '37 */4 * * *'
   workflow_dispatch:
     inputs:
       purge_history:
