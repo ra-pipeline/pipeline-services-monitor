@@ -3190,5 +3190,17 @@
     "status": "failed",
     "run_id": "51650186533",
     "run_url": "https://github.com/ra-pipeline/pipeline-services-monitor/actions/runs/51650186533"
+  },
+  {
+    "timestamp": "2026-12-25T00:41:55.631397+00:00",
+    "date_display": "2026-12-25 00:41 UTC",
+    "passed": 23,
+    "failed": 26,
+    "skipped": 32,
+    "total": 81,
+    "duration": 263.47,
+    "status": "failed",
+    "run_id": "51695231543",
+    "run_url": "https://github.com/ra-pipeline/pipeline-services-monitor/actions/runs/51695231543"
   }
 ]
